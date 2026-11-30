@@ -20,6 +20,6 @@ Bluesky: [@xvw.lol](https://bsky.app/profile/xvw.lol)<br/>
 Fediverse: [@xvw@merveilles.town](https://merveilles.town/@xvw)<br/>
 X: [@vdwxv](https://vdwxv)
 
-I am an OCaml Senior Software Engineer at Tarides working in the Editor team, especially on OCaml, (on Merlin and OCaml LSP and I maitain the Emacs mode for OCaml). I a m very interested in Functional Programming, type system and Languages tooling.
+I am an OCaml Senior Software Engineer at Tarides working in the Editor team, especially on OCaml, (on Merlin and OCaml LSP and I maitain the Emacs mode for OCaml). I am very interested in Functional Programming, type system and Languages tooling.
 
-I have a website : https://xvw.lol
+I have a website: [https://xvw.lol](tps://xvw.lol)
