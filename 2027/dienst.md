@@ -18,6 +18,6 @@ In this session, I’ll share a decade of experience building enterprise CI pipe
 
 
 ### Johannes Dienst
-['@JohannesDienst@mastodon.social]('@JohannesDienst@mastodon.social)
+Fediverse: [@JohannesDienst@mastodon.social](https://mastodon.social/@JohannesDienst)
 
 Johannes Dienst is a software architect at beyonnex. His focus is on automation, documentation, and building the right thing right. Apart from IT he lifts things up and puts them down and tries to be a stoic.

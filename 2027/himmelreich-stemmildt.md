@@ -19,6 +19,7 @@ Geschäftslogik im Frontend, Schatten-IT, gleiche Funktionalitäten in verschied
 Jens Himmelreich ist Gründer und Fellow bei neuland – Büro für Informatik und verfügt über fast drei Jahrzehnte Erfahrung in der Softwareentwicklung. Als ausgebildeter Informatiker, Philosoph und Organisationsentwickler schlägt er eine Brücke zwischen Technologie und menschlichem Systemdenken.
 
 ### Benedikt Stemmildt
-['@slashbene.bsky.social (Bluesky), @slashBene (X)]('@slashbene.bsky.social (Bluesky), @slashBene (X))
+Bluesky: [@slashbene.bsky.social](https://bsky.app/profile/slashbene.bsky.social)<br/>
+X: [@slashBene](https://x.com/@slashBene)
 
 Benedikt Stemmildt ist Founder & Co-CEO von hackers&wizards in Hamburg, das Engineering- und Produktteams in Agentic Engineering schult und mit Mentoring begleitet, bis alle Rollen eingespielt zusammenarbeiten. Mit Alex Merced schrieb er Building the Agentic Software Factory (Packt), er moderiert den Podcast Rethink Engineering und leitet das Programm der code.talks. Davor arbeitete er als Engineer, Architekt und CIO bei OTTO, Breuninger und BLUME2000. Auf der Bühne spricht er darüber, wie Teams von Vibe Coding zu Agentic Engineering kommen, über Architektur, wenn AI mehr Code schreibt, und über Developer Experience als Strategie.

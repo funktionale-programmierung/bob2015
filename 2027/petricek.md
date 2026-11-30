@@ -18,6 +18,6 @@ The same five cultures that shaped programming since its inception continue shap
 
 
 ### Tomas Petricek
-[https://bsky.app/profile/tomasp.net](https://bsky.app/profile/tomasp.net)
+Bluesky: [@tomasp.net](https://bsky.app/profile/tomasp.net)
 
 Tomas Petricek is an associate professor at Charles University in Prague. He is interested in the theory, history, and practice of programming, and uses methods ranging from theoretical programming language research and applied open-source development to interdisciplinary approaches that examine programming through the perspectives of history and philosophy. He holds a PhD from the University of Cambridge and has previously worked on the F# language at Microsoft Research, as well as on data science tools at the Alan Turing Institute and the University of Kent.

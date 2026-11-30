@@ -20,6 +20,6 @@ The running example is paying an invoice, with the controls any finance team wou
 
 
 ### kevinhammond
-['@ensurablesys]('@ensurablesys)
+X: [@ensurablesys](https://x.com/ensurablesys)
 
 Kevin Hammond is CEO and co-founder of Ensurable Systems, an Edinburgh-based engineering company working on high-assurance distributed systems. He chairs the Intersect Technical Steering Committee for Cardano and takes part in the Agentic AI Foundation’s Identity & Trust working group. Before founding Ensurable he worked on Cardano core engineering at IOG. His career in functional programming goes back to the early days of Haskell, covering compiler development, parallel and real-time functional programming, and formal methods, including many years as a professor at the University of St Andrews.

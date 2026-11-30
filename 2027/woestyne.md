@@ -16,7 +16,9 @@ This presentation describes the work that led to the integration of the Typing R
 
 
 ### Xavier Van de Woestyne
-['@xvw@merveilles.town, @xvw.lol, @vdwxv]('@xvw@merveilles.town, @xvw.lol, @vdwxv)
+Bluesky: [@xvw.lol](https://bsky.app/profile/xvw.lol)<br/>
+Fediverse: [@xvw@merveilles.town](https://merveilles.town/@xvw)<br/>
+X: [@vdwxv](https://vdwxv)
 
 I am an OCaml Senior Software Engineer at Tarides working in the Editor team, especially on OCaml, (on Merlin and OCaml LSP and I maitain the Emacs mode for OCaml). I a m very interested in Functional Programming, type system and Languages tooling.
 

@@ -18,6 +18,6 @@ You will get criteria for judging whether an open-source project is likely to pr
 
 
 ### Tim Zöller
-[https://mainz.social/@javahippie](https://mainz.social/@javahippie)
+Fediverse: [@javahippie@mainz.social](https://mainz.social/@javahippie)
 
 Tim is managing director of Otus GmbH and lambdaschmiede GmbH, lives in Mainz and works as an IT consultant. He has been working with Java since 2008 and has seen many kinds of projects since: as the only developer in a 50-person company, as a team member at DAX corporations and as a senior architect in the German public sector, writing both proprietary and open-source code. In 2024 he co-founded the open-source process engine Operaton, which he has maintained ever since.
