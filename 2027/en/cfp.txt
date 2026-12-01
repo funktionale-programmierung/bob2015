@@ -1,0 +1,38 @@
+Subject: Call for Participation: BOB 2027 (Berlin, Feb 26)
+
+=========================================================================
+			       BOB 2027
+			      Conference
+	     “What happens if we simply use what’s best?”
+		       Feb 26, 2027, Berlin
+		       https://bobkonf.de/2027/
+
+	    Program: https://bobkonf.de/2027/program.html
+	  Registration: https://bobkonf.de/2027/registration.html
+=========================================================================
+
+BOB conference is a place for developers, architects, and
+decision-makers to explore technologies beyond the mainstream in
+software development and to find the best tools available to software
+developers today. Our goal is for all participants of BOB to return
+home with new insights that enable them to improve their own software
+development experience.
+
+The program features 16 talks and 8 tutorials on current topics:
+
+https://bobkonf.de/2027/program.html
+
+Talk subjects includes formal methods, functional programming,
+software architecture, event-driven systems, programming languages,
+and the culture and organization of software development.
+
+BOB tutorial include sessions on functional programming, Idris,
+accessibility, configuration, unikernels, formal methods, and ethics.
+
+Xavier Leroy of OCaml and CompCert fame will give the keynote.
+
+Registration is open - many discount options - including limited
+early-bird discounts - are available, as are grants for members of
+groups underrepresented in tech.
+
+https://bobkonf.de/2027/registration.html
