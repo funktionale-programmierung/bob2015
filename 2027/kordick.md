@@ -20,7 +20,9 @@ No magic, no demos of models being clever. The argument runs the other way: the 
 
 
 ### jkordick
-['@jkordick (bluesky, github, x)]('@jkordick (bluesky, github, x))
+Bluesky:  [@jkordick.bsky.social](https://bsky.app/profile/jkordick.bsky.social)<br/>
+Github:  [@jkordick](https://github.com/jkordick)<br/>
+X: [@jkordick](https://x.com/jkordick)
 
 Julia is a Global Black Belt at Microsoft, helping large-scale organizations accelerate dev workflows through pragmatic, end-to-end platform engineering and modernize legacy applications with the help of agentic AI. With a background as a Software Engineer, Dev Lead, and Cloud Solution Architect, she speaks fluent developer and management - and knows how to bridge the gap without losing either side in translation.
 

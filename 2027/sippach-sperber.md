@@ -17,11 +17,14 @@ In diesem Vortrag schauen wir unter die Oberfläche: Wir erklären, was Continua
 
 
 ### Falk Sippach
-[sippsack](sippsack)
+Bluesky: [@sippsack.bsky.social](https://bsky.app/profile/sippsack.bsky.social)<br/>
+Fediverse: [@sippsack@ijug.social](https://mastodon.social/@sippsack@ijug.social)<br/>
+X: [@sippsack](https://x.com/sippsack)
 
 Falk Sippach ist bei der embarc Software Consulting GmbH als Softwarearchitekt, Berater und Trainer stets auf der Suche nach dem Funken Leidenschaft, den er bei seinen Teilnehmern, Kunden und Kollegen entfachen kann. Bereits seit 20 Jahren unterstützt er in meist agilen Softwareentwicklungsprojekten im Java-Umfeld. Als aktiver Bestandteil der Community (Mitorganisator der JUG Darmstadt und Mitglied der Java Champions) teilt er zudem sein Wissen gern in Artikeln, Blog-Beiträgen, sowie bei Vorträgen auf Konferenzen oder User Group Treffen und unterstützt bei der Organisation diverser Fachveranstaltungen.
 
 ### Michael Sperber
-['@sperbsen@discuss.systems]('@sperbsen@discuss.systems)
+Bluesky: [@sperbsen.bsky.social](https://bsky.app/profile/sperbsen.bsky.social) <br/>
+Fediverse: [@sperbsen@discuss.systems](https://discuss.systems/@sperbsen)
 
 Mike is CEO of Active Group in Tübingen, Germany.  He is an internationally recognized expert on functional programming and software architecture. He's written many research papers on the subject as well as several books.  He's a member of iSAQB's strategy council and curator of its curricula on Functional Software Architecture, Domain-Specific Language, and Formal Methods, and also works on its Foundation Curriculum.

@@ -20,6 +20,6 @@ The talk introduces the idea of policies, shows how it carries over from theory 
 
 
 ### Majid Babaeifar
-[https://www.linkedin.com/in/majidbabaeifar/](https://www.linkedin.com/in/majidbabaeifar/)
+[LinkedIn](https://www.linkedin.com/in/majidbabaeifar/)
 
 Majid Babaeifar is a software engineer with eight years of experience building distributed, high-availability, low-latency systems. At the University of Bamberg, Majid wrote a master’s thesis under Prof. Michael Mendler on bringing policy-based scheduling to Rust, which led to the rpbs library and a paper on its formal semantics. Majid writes about software architecture and engineering fundamentals at majidbabaeifar.com.

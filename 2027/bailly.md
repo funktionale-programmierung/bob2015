@@ -23,6 +23,6 @@ This tutorial is aimed at people with some functional programming experience int
 
 
 ### Arnaud Bailly
-['@pankzsoft.net]('@pankzsoft.net)
+Bluesky: [@pankzsoft.net](https://bsky.app/profile/pankzsoft.net)
 
 Arnaud has been developing software and helping teams develop software for nearly three decades, in various technologies, contexts and roles. He is interested in everything software-related with a peculiar passion for strongly-typed functional programming.

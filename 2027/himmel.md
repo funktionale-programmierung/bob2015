@@ -19,6 +19,6 @@ In my talk, I will show how verifying a claimed Lean proof works today, both phi
 
 
 ### Julia Himmel
-[https://hachyderm.io/@juhi](https://hachyderm.io/@juhi)
+Fediverse: [@juhi@hachyderm.io](https://hachyderm.io/@juhi)
 
 Julia is a tech lead at the Lean Focused Research Organization, the non-profit behind the Lean theorem prover and programming language. She leads the standard library team, helping advance Lean as a tool for developing production-ready formally verified software.

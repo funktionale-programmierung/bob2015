@@ -18,7 +18,7 @@ These per-key processes are close cousins of Orleans' virtual actors. In this ta
 
 
 ### Arnaldo Cesco
-[https://mastodon.bida.im/@annopaolo](https://mastodon.bida.im/@annopaolo)
+Fediverse: [@annopaolo@mastodon.bida](https://mastodon.bida.im/@annopaolo)
 
 I am a computer scientist, hiker, reader. Not necessarily in this order.
 I worked as a software engineer and team leader at Clea, first contributing to and then leading the development of its IoT platform. Before that, I did research on the theory of distributed systems, mainly Petri nets. I mostly write functional code (Elixir, Lean), appreciate software with solid theoretical foundations, and care about systems that keep their guarantees when things go wrong.
