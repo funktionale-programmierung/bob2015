@@ -6,6 +6,7 @@ speaker: Kaan Sahin
 time: 13:00–14:30
 type: Tutorial
 language: german
+portrait: sahin.jpg
 head: 2027
 ---
 
