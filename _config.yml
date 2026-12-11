@@ -5,10 +5,6 @@ highlighter: rouge
 safe: true
 lsi: false
 
-exclude:
-  - "*/en/cfc.md"
-  - "*/*/cfc.txt"
-
 sharing :
   twitter :
     size :
