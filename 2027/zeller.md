@@ -22,7 +22,7 @@ In der Informatik geht es um Problemlösungen. In der Theorie steht die technisc
 
 Derartige Gewissensbisse führen gerne zu Kopfzerbrechen. Während wir für technische Probleme Herangehensweisen gelernt haben, sind wir bei ethischen Fragen oftmals weniger geübt.
 
-In diesem Tutorial wollen wir, nach dem Vorbild von "Gewissensbisse: Fallbeispiele zu ethischen Problemen", Fälle besprechen bei denen wir, zur Abwechslung, die Aufmerksamkeit auf die ethischen Aspekte unser Arbeit lenken. Wir wollen einen Raum schaffen für gemeinsamen Austausch, in dem das Verständnis für die Ambiguität von ethischen Problemen gestärkt wird. Des Weiteren wollen wir zusammen Ideen für den Umgang mit ethischen Problemen im (Arbeits-)Alltag erarbeiten.
+In diesem Tutorial wollen wir, nach dem Vorbild von "Gewissensbisse: Fallbeispiele zu ethischen Problemen der Informatik", Fälle besprechen bei denen wir, zur Abwechslung, die Aufmerksamkeit auf die ethischen Aspekte unser Arbeit lenken. Wir wollen einen Raum schaffen für gemeinsamen Austausch, in dem das Verständnis für die Ambiguität von ethischen Problemen gestärkt wird. Des Weiteren wollen wir zusammen Ideen für den Umgang mit ethischen Problemen im (Arbeits-)Alltag erarbeiten.
 
 
 ### Christina Zeller
